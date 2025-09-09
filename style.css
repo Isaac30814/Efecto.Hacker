@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: black;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* Canvas hacker */
+canvas {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+/* Contenedor carta */
+.carta-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+}
+
+/* Carta */
+.carta {
+  background: rgba(255, 240, 250, 0.95);
+  color: #333;
+  padding: 20px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7);
+  opacity: 0;
+  transform: scale(0.8);
+  pointer-events: none;
+  transition: all 0.5s ease;
+}
+
+/* Estado visible (cuando se abre) */
+.carta.show {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+/* Título con Parisienne */
+.carta h2 {
+  font-family: 'Parisienne', cursive;
+  font-size: 28px;
+  color: #d63384;
+  margin-bottom: 10px;
+}
+
+/* Contenido con Caveat */
+.carta p {
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Botón */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #ff66cc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(255, 105, 180, 0.7);
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1493;
+}
